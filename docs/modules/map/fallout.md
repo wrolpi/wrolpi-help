@@ -34,6 +34,8 @@ Every burst is a surface burst, the case with the most local fallout.
 > To add a target, click **Add a target**, then click the map where the target is. Name it and
 > choose its weapon.
 
+![A target on the Targets step](fallout-targets.png)
+
 Right-clicking the map (or long-pressing on mobile) and choosing **Add Target Here** adds one too.
 While you are placing a target the cursor is a crosshair; **Stop** or Escape stops placing.
 
@@ -59,6 +61,8 @@ Saved targets are kept in `map_nuclear.yaml` in your media directory, apart from
 listed in the **Nuclear Targets** table on the [Pins tab](index.md#pins-tab), where you can delete
 one.
 
+![The Nuclear Targets table](fallout-nuclear-targets-table.png)
+
 ### Weapons
 
 The weapons are those deployed or in active stockpiles, by country, with their yields quoted from
@@ -72,6 +76,8 @@ weapon all fission (as Glasstone and Dolan plan for). Where the sources give a r
 top of it is used: the case with the most fallout.
 
 ## Wind
+
+![The Wind step](fallout-wind.png)
 
 | Wind | What it does |
 |------|--------------|
@@ -116,6 +122,8 @@ The map is colored by one of two views.
 
 ### Hour by Hour
 
+![Fallout 12 hours after a burst, in a wind from the north](fallout-hour-by-hour.png)
+
 The dose rate in R/hr (roentgens an hour, about 10 mSv each) at a time after the bursts, from 1 hour
 to 2 weeks. Move the slider, or press ▶ to play the hours in turn. Only the fallout which has landed
 by then is shown, as strong as it is then:
@@ -134,6 +142,8 @@ by then is shown, as strong as it is then:
 | Pale yellow | 0.1+ R/hr |
 
 ### Total Dose
+
+![The total dose in the first two weeks](fallout-total-dose.png)
 
 The dose of someone outdoors the whole time in the first two weeks, from when the fallout arrives,
 in R. Indoors is less: about 2 to 3 times less in a house, 10 times or more in a basement.
@@ -155,6 +165,8 @@ The forecast winds aloft are downloaded by the weather subscription, on the map'
 
 > To download the forecast, open the map's **Manage** tab and turn on **Download the weather
 > forecast from Open-Meteo every day**.
+
+![The Weather section of the Manage tab](fallout-weather.png)
 
 - It downloads the winds aloft, hour by hour for four days, from [Open-Meteo](https://open-meteo.com/)
   around your saved nuclear targets. With no saved targets there is nothing to download.
