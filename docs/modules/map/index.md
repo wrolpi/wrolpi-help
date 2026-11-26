@@ -14,6 +14,7 @@ self-hosting vector maps from a single PMTiles file.
 | [Terrain](terrain.md) | Hillshade and contour lines. |
 | [Overlays](overlays.md) | Drawing your own data over the map: power lines, trails, imagery, and their styles and icons. |
 | [Exporting a Map as a PDF](export.md) | Printing a 1:24,000 topographic sheet, or carrying it on a phone. |
+| [Fallout Simulator](fallout.md) | Where the fallout of nuclear bursts would land, hour by hour, and the weather forecast it uses. |
 
 ## Map Tab
 
@@ -27,6 +28,8 @@ The Map tab displays an interactive map with the following controls:
 - **Fullscreen** (top-right) — Expand the map to fill the entire screen.
 - **Export** (top-right, the printer) — Make a PDF of a 1:24,000 topographic sheet. See
   [Exporting a Map as a PDF](export.md).
+- **Nuclear** (top-right, ☢) — Simulate the fallout of nuclear bursts. See
+  [Fallout Simulator](fallout.md).
 - **Scale Bar** (bottom-left) — Distance scale. Click to toggle between metric and imperial.
 - **Dark/Light Mode** — The map automatically matches your WROLPi theme.
 
@@ -39,7 +42,8 @@ Right-click (or long-press on mobile) anywhere on the map to open the context me
   The filename includes the GPS coordinates of the center of the map.
 - **Export a 1:24,000 map** — Start a [PDF export](export.md) with the quadrangle
   you clicked already chosen.
-- **Add Pin** — Place a named pin at that location.
+- **Add Pin Here** — Place a named pin at that location. In nuclear mode this is **Add Target Here**,
+  which adds a [fallout target](fallout.md#targets).
 
 ### Sharing Coordinates
 
@@ -90,9 +94,16 @@ The Pins tab shows a table of all your pins with:
 - **Edit** — Change the pin's name or description
 - **Delete** — Remove the pin
 
+### Nuclear Targets
+
+The targets saved by the [fallout simulator](fallout.md) are listed in their own table below your
+pins, with each target's weapon, coordinates, and when it was saved. Click the coordinates to fly the
+map there, or delete a target. They are kept in `map_nuclear.yaml`, apart from your pins.
+
 ## Manage Tab
 
-The Manage tab lists your map files and your map subscriptions. See [Map Files](files.md).
+The Manage tab lists your map files and your map subscriptions (see [Map Files](files.md)), and the
+weather forecast the [fallout simulator](fallout.md#the-weather-subscription) uses.
 
 ## Global Search
 

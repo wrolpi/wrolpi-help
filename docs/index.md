@@ -46,6 +46,7 @@ Information about the parts of the WROLPi interface.
     * [Terrain](modules/map/terrain.md)
     * [Overlays](modules/map/overlays.md)
     * [Exporting a Map as a PDF](modules/map/export.md)
+    * [Fallout Simulator](modules/map/fallout.md)
 * [Zim](modules/zim/index.md)
 * [Repos](modules/repos/index.md)
 * [Bookmarks](modules/bookmarks/index.md)
