@@ -113,6 +113,6 @@ describes each container; a container Caddy serves links to Caddy's port for it.
 
 The API database is SQLite at `/media/wrolpi/config/wrolpi.db` (no database container).
 
-*The following screenshot is from a healthy WROLPi running in Docker containers*
+*The following screenshot is from a healthy WROLPi running in Docker containers, with Samba turned off*
 
 ![Docker mode services](services-docker-mode.png)
