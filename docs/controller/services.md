@@ -14,6 +14,8 @@ The following services are managed by the Controller:
 | wrolpi-help       | 8086   | Documentation server             |
 | wrolpi-kiwix      | 8085   | Offline wiki server (Kiwix)      |
 | wrolpi-tiles      | 8088   | [Map tiles for ATAK and iTAK](../modules/map/atak.md) |
+| wrolpi-vpn        | -      | [VPN for torrents](../modules/torrents/vpn.md) |
+| wrolpi-torrent    | 8091   | [Torrents](../modules/torrents/index.md) (the qBittorrent WebUI) |
 | caddy             | 80/443 | Web server and reverse proxy     |
 | smbd / nmbd       | 445    | Samba file sharing               |
 
@@ -94,7 +96,8 @@ In Docker deployments, the Controller manages Docker containers instead of syste
 
 ### Docker Container Architecture
 
-Caddy handles HTTPS termination and reverse proxying for all services in a single `web` container:
+Caddy handles HTTPS termination and reverse proxying for all services in a single `web` container. The Services list
+describes each container; a container Caddy serves links to Caddy's port for it.
 
 | Container    | Port | Description                    |
 |--------------|------|--------------------------------|
@@ -104,6 +107,8 @@ Caddy handles HTTPS termination and reverse proxying for all services in a singl
 | `controller` | 8080 | Controller service (HTTP)      |
 | `help`       | 8086 | Help documentation (via Caddy) |
 | `zim`        | 8085 | Kiwix wiki server (via Caddy)  |
+| `vpn`        | 8091 | [VPN](../modules/torrents/vpn.md) and [torrents](../modules/torrents/index.md): the qBittorrent WebUI (via Caddy) |
+| `archive`    | 8083 | Archiving (SingleFile and Readability) |
 | `samba`      | 445  | Samba file sharing             |
 
 The API database is SQLite at `/media/wrolpi/config/wrolpi.db` (no database container).
