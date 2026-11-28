@@ -21,6 +21,8 @@ The Download menu offers a form for each kind of download:
 * **RSS Feed** — watch an RSS feed and automatically download new entries with either the Video or Archive
   downloader. Options include the frequency and title/URL filters.
 * **Files** — download any file from a URL into a directory of your choosing.
+* **Torrent** — download torrents (magnet links, `.torrent` URLs or files), only through a VPN. See
+  [Torrents](../torrents/index.md).
 * **Scrape** — crawl a web page (up to a chosen depth and page limit) collecting every linked file that matches your
   list of file suffixes (for example `.pdf,.mp4`), then download those files to a destination.
 

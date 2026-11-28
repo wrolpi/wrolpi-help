@@ -33,7 +33,9 @@ All configs are stored in the `config` directory of your media directory: `/medi
 | `recently_viewed.yaml` | Your 1,000 most recently viewed files, and [where you left off](viewing-progress.md) in each. |
 | `inventory/*.yaml` | One file per [Inventory](../modules/inventory/index.md), plus the food catalog. |
 | `cookies.txt.enc` | Your [encrypted cookies](../modules/videos/cookies.md). |
-| `controller.yaml` | [Controller](../controller/index.md) settings: drives, Samba shares, hotspot. |
+| `controller.yaml` | [Controller](../controller/index.md) settings: drives, Samba shares, hotspot, the [VPN](../modules/torrents/vpn.md). |
+| `torrents/` | One `<hash>.yaml` per [Torrent](../modules/torrents/index.md), with its `<hash>.torrent` file. |
+| `vpn/` | The [VPN](../modules/torrents/vpn.md)'s config file and login. Never served on your network, nor copied to a secondary. |
 | `fstab.yaml` | The WROLPi-managed mount table for your drives. |
 | `backup/` | Automatic dated backups of your configs (see below). |
 | `ssl/` | Your generated [HTTPS certificates](certificates.md). |

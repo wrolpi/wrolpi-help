@@ -20,6 +20,8 @@ For advanced users or scripting, services can be controlled directly with these 
 | Zim        | `systemctl status wrolpi-kiwix` | `journalctl -u wrolpi-kiwix` | `systemctl restart wrolpi-kiwix` | `systemctl stop wrolpi-kiwix` | `systemctl start wrolpi-kiwix` |
 | Caddy      | `systemctl status caddy`        | `journalctl -u caddy`        | `systemctl restart caddy`        | `systemctl stop caddy`        | `systemctl start caddy`        |
 | Help       | `systemctl status wrolpi-help`  | `journalctl -u wrolpi-help`  | `systemctl restart wrolpi-help`  | `systemctl stop wrolpi-help`  | `systemctl start wrolpi-help`  |
+| [VPN](../modules/torrents/vpn.md) | `systemctl status wrolpi-vpn` | `journalctl -u wrolpi-vpn` | `systemctl restart wrolpi-vpn` | `systemctl stop wrolpi-vpn` | `systemctl start wrolpi-vpn` |
+| [Torrents](../modules/torrents/index.md) | `systemctl status wrolpi-torrent` | `journalctl -u wrolpi-torrent` | `systemctl restart wrolpi-torrent` | `systemctl stop wrolpi-torrent` | `systemctl start wrolpi-torrent` |
 
 The SQLite database is a file under `/media/wrolpi/config/` — there is no database systemd service.
 Maps are served by Caddy from PMTiles files (no map rendering service).

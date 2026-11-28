@@ -50,6 +50,8 @@ Information about the parts of the WROLPi interface.
     * [ATAK and iTAK](modules/map/atak.md)
 * [Zim](modules/zim/index.md)
 * [Repos](modules/repos/index.md)
+* [Torrents](modules/torrents/index.md)
+    * [The VPN for Torrents](modules/torrents/vpn.md)
 * [Bookmarks](modules/bookmarks/index.md)
 * [Inventory](modules/inventory/index.md)
     * [Summary](modules/inventory/summary.md)
