@@ -13,6 +13,7 @@ The following services are managed by the Controller:
 | wrolpi-app        | 3000   | React frontend application       |
 | wrolpi-help       | 8086   | Documentation server             |
 | wrolpi-kiwix      | 8085   | Offline wiki server (Kiwix)      |
+| wrolpi-tiles      | 8088   | [Map tiles for ATAK and iTAK](../modules/map/atak.md) |
 | caddy             | 80/443 | Web server and reverse proxy     |
 | smbd / nmbd       | 445    | Samba file sharing               |
 

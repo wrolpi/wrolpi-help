@@ -15,6 +15,7 @@ self-hosting vector maps from a single PMTiles file.
 | [Overlays](overlays.md) | Drawing your own data over the map: power lines, trails, imagery, and their styles and icons. |
 | [Exporting a Map as a PDF](export.md) | Printing a 1:24,000 topographic sheet, or carrying it on a phone. |
 | [Fallout Simulator](fallout.md) | Where the fallout of nuclear bursts would land, hour by hour, and the weather forecast it uses. |
+| [ATAK and iTAK](atak.md) | The ATAK tab: adding your map to ATAK or iTAK, taking an area offline, and the tile service. |
 
 ## Map Tab
 
@@ -99,6 +100,11 @@ The Pins tab shows a table of all your pins with:
 The targets saved by the [fallout simulator](fallout.md) are listed in their own table below your
 pins, with each target's weapon, coordinates, and when it was saved. Click the coordinates to fly the
 map there, or delete a target. They are kept in `map_nuclear.yaml`, apart from your pins.
+
+## ATAK Tab
+
+The ATAK tab adds your map to ATAK (Android) and iTAK (iPhone), and shows what the tile service is
+doing. See [ATAK and iTAK](atak.md).
 
 ## Manage Tab
 
