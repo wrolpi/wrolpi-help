@@ -9,7 +9,8 @@ WROLPi. Everything works offline.
 
 ## Getting Species
 
-Species are downloaded per map region, the same regions as the maps.
+Species are downloaded per map region, the same regions as the maps, or all at once with **Planet (every
+region)**.
 
 ![The Species section of the Manage tab](species-manage.png)
 
@@ -25,6 +26,8 @@ Species are downloaded per map region, the same regions as the maps.
   You can follow the download on the **Downloads** page.
 - **Unsubscribe** stops the updates. The region's species stay on your WROLPi.
 - **Delete** removes the region's species.
+- **Planet (every region)** is every region in one download (about 1 GB). When you have it, WROLPi uses it alone
+  and ignores any region you also downloaded, so nothing is counted twice.
 
 Each download is checked against a signature before it is used. The files are kept in the `inat` folder of
 your map directory.
@@ -38,7 +41,8 @@ your map directory.
 The panel lists the species seen near the middle of the map. Move the map and the list follows it.
 
 - **Search by name**: type any part of a common or scientific name (`aspen`, `populus trem`). Every word
-  you type must start a word of the name.
+  you type must start a word of the name. A species' other English names are searched too: `monarch` finds the
+  Monarch Butterfly, and `redbreast` finds the American Robin.
 - **Group**: only plants, birds, mammals, reptiles, amphibians, ray-finned fishes, insects, arachnids,
   mollusks, fungi, or everything else.
 - **Within**: how far from the middle of the map counts as nearby: 10, 30 or 100 km.
@@ -65,8 +69,24 @@ Every place the species has been seen is drawn as a dot.
   planted tree far away does not zoom the map out to a continent; those dots are still drawn.
 - **Back** returns to the list and removes the dots.
 
-The panel also says how many times the species was seen in the regions you downloaded, and in how many
-places.
+The panel also shows:
+
+- the species' other English names ("Also called…")
+- a bar for each month of the year: how often it was seen that month, all years together. It shows when a plant
+  flowers, when a bird passes through, or when a mushroom comes up.
+- how many times it was seen in the regions you downloaded, and in how many places.
+
+### What Else Was Seen Here
+
+> To see what was seen at a place in a species' range, click one of its dots.
+
+![A dot's popup](species-popup.png)
+
+The popup is about the square of the map (about 11 km across) that the dot is in:
+
+- how many times the species was seen in that square
+- the months it was seen there
+- the other species seen in that square, the most seen first. Click one to show its range instead.
 
 ### Reading About a Species
 
