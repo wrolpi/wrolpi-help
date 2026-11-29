@@ -65,8 +65,8 @@ Every place the species has been seen is drawn as a dot.
 - Zoomed out, each dot is a square about 11 km (0.1°) across that has at least one sighting.
 - Zoomed in (zoom 7 and closer), each dot is a square about 2 km (0.02°) across, and only sightings with an
   exact location are used. A species with no exact locations keeps its larger dots.
-- **Zoom to range** fits the map to the dots. It ignores the few farthest dots on each side, so a single
-  planted tree far away does not zoom the map out to a continent; those dots are still drawn.
+- **Zoom to range** fits the map to the group of dots nearest the middle of the map. A species planted far from
+  home (giant sequoias in Britain, say) zooms to wherever you are looking; the dots elsewhere are still drawn.
 - **Back** returns to the list and removes the dots.
 
 The panel also shows:
