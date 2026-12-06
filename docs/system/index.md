@@ -8,6 +8,7 @@
     * [Map](#map) (`:8084`)
     * [Zim](#zim) (`:8085`)
     * [Help](#help) (`:8086`)
+    * [MCP](ai-assistants.md) for AI assistants (`:8089`)
 * WROLPi services are started and maintained by `systemd`.  [Logs](logs.md) are gathered by `systemd`.
 
 ## Services

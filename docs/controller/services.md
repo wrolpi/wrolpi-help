@@ -14,6 +14,7 @@ The following services are managed by the Controller:
 | wrolpi-help       | 8086   | Documentation server             |
 | wrolpi-kiwix      | 8085   | Offline wiki server (Kiwix)      |
 | wrolpi-tiles      | 8088   | [Map tiles for ATAK and iTAK](../modules/map/atak.md) |
+| wrolpi-mcp        | 8089   | [MCP server for AI assistants](../system/ai-assistants.md) |
 | wrolpi-vpn        | -      | [VPN for torrents](../modules/torrents/vpn.md) |
 | wrolpi-torrent    | 8091   | [Torrents](../modules/torrents/index.md) (the qBittorrent WebUI) |
 | caddy             | 80/443 | Web server and reverse proxy     |
@@ -107,6 +108,7 @@ describes each container; a container Caddy serves links to Caddy's port for it.
 | `controller` | 8080 | Controller service (HTTP)      |
 | `help`       | 8086 | Help documentation (via Caddy) |
 | `zim`        | 8085 | Kiwix wiki server (via Caddy)  |
+| `mcp`        | 8089 | [MCP server for AI assistants](../system/ai-assistants.md) (via Caddy) |
 | `vpn`        | 8091 | [VPN](../modules/torrents/vpn.md) and [torrents](../modules/torrents/index.md): the qBittorrent WebUI (via Caddy) |
 | `archive`    | 8083 | Archiving (SingleFile and Readability) |
 | `samba`      | 445  | Samba file sharing             |
