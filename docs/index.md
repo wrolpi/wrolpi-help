@@ -18,6 +18,7 @@ Information about a WROLPi system.
     * [Reorganize Collections](system/collections/reorganization.md)
 * [Backup](system/backup.md)
 * [Sync: a Second WROLPi](system/sync.md)
+* [AI Assistants (MCP)](system/ai-assistants.md)
 * [Logs](system/logs.md)
 * [Systems](system/index.md)
 * [Services (systemd)](system/systemd.md)
