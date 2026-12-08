@@ -122,6 +122,9 @@ with the part of the README that matched. Repos are also suggested by name as yo
 
 The individual files in a repo are **not** searchable; see [Repos Directory](#repos-directory).
 
+An AI assistant can also search inside the files of your repos, and read them: see
+[AI Assistants (MCP)](../../system/ai-assistants.md#small-local-models-repos).
+
 ## Tagging and Deleting
 
 > To tag a repo, click **Edit** on the repo's page, then click **Tag**.

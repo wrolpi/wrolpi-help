@@ -69,6 +69,23 @@ the certificates your computer trusts, so the HTTPS address works once your WROL
 Any MCP client that connects to a "Streamable HTTP" server by URL works. An assistant that can only start a program
 can run the MCP server on your computer instead; see [wrolpi-mcp](https://github.com/wrolpi/mcp).
 
+## Small local models: repos
+
+Small models do worse the more tools they are offered. Add `/repos` to the address (for example
+`http://wrolpi.local:8089/mcp/repos`) to offer only the four tools for your [Repos](../modules/repos/index.md), the
+offline copies of git repositories:
+
+| Tool | What it does |
+|---|---|
+| `list_repos` | Lists your repos, or those whose name or README matches. |
+| `browse_repo` | Lists one folder of a repo and shows the start of its README. |
+| `search_repo` | Finds text in the files of every repo, or of one repo. Plain text, not a pattern; case is ignored. |
+| `read_repo_file` | Reads a file with line numbers, 150 lines at a time. |
+
+A repo is named by its name, like `wrolpi`, or `owner/name`. Each result ends with the next call to make, which helps
+a small model find its way, for example "Where does WROLPi search the files of a repo?" The full address (`/mcp`)
+includes these four tools too.
+
 ## HTTPS
 
 The HTTPS address works when the computer running the assistant trusts your WROLPi's Root CA. Each WROLPi has its own,
