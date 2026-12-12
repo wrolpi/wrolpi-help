@@ -93,8 +93,28 @@ offers more detail, such as each torrent's peers and files.
 > To open the WebUI, click **qBittorrent WebUI** on the Torrents page.
 
 The WebUI is served on port 8091 of your WROLPi (e.g. `https://wrolpi.local:8091`), to anyone on your network, without a
-password. WROLPi manages qBittorrent's settings, so the WebUI cannot change them. Torrents added or removed in the
-WebUI are added to or removed from WROLPi.
+password. Torrents added or removed in the WebUI are added to or removed from WROLPi.
+
+### WebUI settings
+
+The WebUI can change only some of qBittorrent's settings (**Tools > Options**). Some settings run programs, write
+files outside your library, send traffic around the VPN, or would cut WROLPi off from qBittorrent; anyone on your
+network can open the WebUI, so WROLPi ignores changes to those.
+
+| The WebUI can change | Settings                                                                                            |
+|----------------------|-----------------------------------------------------------------------------------------------------|
+| Queueing             | Torrent queueing; the most active downloads, uploads, torrents and checking torrents; slow torrents |
+| Seeding limits       | The ratio, seeding time and inactive seeding time at which every torrent stops                      |
+| Connections          | The most connections and upload slots, in total and per torrent                                     |
+| Speed                | The alternative speed limits and their schedule; rate limiting uTP, overhead and LAN peers          |
+| BitTorrent           | DHT, PeX, encryption, pre-allocating disk space, announcing to all trackers                         |
+| The WebUI            | Its language, and its confirmations                                                                 |
+
+Everything else is managed by WROLPi, and changes to it are ignored. The total speed limits, and each torrent's own
+seeding limits, are set on the Torrents page (see [Speed Limits](#speed-limits)).
+
+> After saving, the WebUI shows every setting as you left it, even one WROLPi ignored. Reload the WebUI to see the
+> settings qBittorrent is really using.
 
 ## WROL Mode
 
