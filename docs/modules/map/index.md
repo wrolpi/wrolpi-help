@@ -65,8 +65,24 @@ Type in the search box at the top center of the map to find places by name.
 
 - **Place search** — Type a city, town, park, or region name. Results appear in a dropdown
   showing the place name, administrative region (e.g., "Oregon"), and population.
-- **Coordinate search** — Type coordinates like `45.5, -122.6` to navigate directly to
-  that location.
+- **Coordinate search** — Type or paste coordinates to navigate directly to that location.
+  The map shows them, and puts them in its URL, as decimal degrees (`40.357369,-111.900099`), and
+  zooms in as far as their precision allows. These are understood:
+
+    | System | Example |
+    |---|---|
+    | Decimal degrees | `40.3573686, -111.9000992` or `40.3573686 N 111.9000992 W` |
+    | Degrees, decimal minutes | `40° 21.442' N, 111° 54.006' W` or `N40 21.442 W111 54.006` |
+    | Degrees, minutes, seconds | `40° 21′ 26.53″ N, 111° 54′ 00.36″ W` or `40 21 26.53 -111 54 0.36` |
+    | UTM | `12T 423569 4467811` or `UTM zone 12 N 4,467,811.639 m, E 423,569.319 m` |
+    | MGRS / USNG | `12TVK2356967811` or `12T VK 23569 67811` |
+    | State Plane (NAD83) | `Utah Central N 2,224,785.632 m, E 466,014.905 m` (feet: add `ft`) |
+    | Plus Code | `85GC934X+WX` (full codes only) |
+    | Links | `geo:40.3574,-111.9001`, Google Maps and OpenStreetMap links |
+
+  State Plane needs the zone's name (`Texas North Central`, `California zone 3` or `CA III`).
+  Coordinates in feet are in the foot the state uses (international or US survey) unless they
+  say `usft` or `ift`.
 - **Proximity bias** — Results are sorted by proximity to your current map view, so nearby
   places appear first.
 - **Prefix matching** — Typing partial names works (e.g., "Port" finds "Portland").
