@@ -60,6 +60,7 @@ Information about the parts of the WROLPi interface.
     * [Ration](modules/inventory/ration.md)
     * [Export](modules/inventory/export.md)
 * Calculators
+    * [Hash](modules/calculators/hash.md)
     * [One-Time Pad](modules/calculators/one-time-pad.md)
     * [Solar](modules/calculators/solar.md)
     * [Speed Test](modules/calculators/speed-test.md)
